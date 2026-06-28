@@ -1,0 +1,12 @@
+crewai[tools]>=0.28.0
+openai>=1.4.0
+python-dotenv>=1.0.0
+yt-dlp>=2026.6.9
+streamlit>=1.35.0
+markdown>=3.4.0
+markdown-pdf>=0.1.0
+
+pypinyin>=0.50.0
+pykakasi>=2.3.0
+hangul-romanize>=0.1.0
+jamo>=0.4.1
